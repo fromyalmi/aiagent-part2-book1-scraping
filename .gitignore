@@ -223,4 +223,25 @@ $RECYCLE.BIN/
 # Windows shortcuts
 *.lnk
 
+# venv
+.venv/
+venv/
+
+# output artifacts
+output/
+*.csv
+*.jsonl
+failed_urls.txt
+
+# python cache
+__pycache__/
+*.pyc
+
+# env / secrets
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
 # End of https://www.toptal.com/developers/gitignore/api/windows,python,visualstudiocode

@@ -85,8 +85,8 @@ Expected output / 기대값: 10
 - If CSV looks weird due to encoding, reopen with UTF-8.
 
 ---
+Folder structure
 
-## Folder structure
 scraping_practice/
 ├─ app.py
 ├─ requirements.txt
@@ -95,4 +95,3 @@ scraping_practice/
    ├─ books_scraping.csv
    ├─ books_scraping_llm.jsonl
    └─ failed_urls.txt
-
